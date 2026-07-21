@@ -46,7 +46,7 @@ export default function Index() {
           </Pressable>
         </View>
         <View style={{marginTop: 30}}>
-          <Text style={{color:"#fff", textAlign:"center"}}>Existing account? <Link style={{fontWeight:"bold"}} href={"/"}>Log in</Link></Text>
+          <Text style={{color:"#fff", textAlign:"center"}}>Existing account? <Link style={{fontWeight:"bold"}} href={"/login"}>Log in</Link></Text>
         </View>
       </SafeAreaView>
     </LinearGradient>
