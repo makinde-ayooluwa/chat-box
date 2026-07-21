@@ -4,7 +4,7 @@ import { Image } from "expo-image"
 import LogoFile from '../assets/img/logo-2.png';
 import { SafeAreaView } from "react-native-safe-area-context";
 import { AntDesign, FontAwesome5, FontAwesome6 } from "@expo/vector-icons"
-import { Link } from "expo-router";
+import { Link, router } from "expo-router";
 export default function Index() {
   const backgroundColors = [
     "#320275ff",
@@ -41,7 +41,7 @@ export default function Index() {
           <View style={styles.line} />
         </View>
         <View style={{ width: "100%" }}>
-          <Pressable style={{ width: "90%", alignSelf: "center", backgroundColor:"#fff", marginTop: 20, padding: 15,borderRadius: 15 }}>
+          <Pressable onPress={()=>router.push("/sign-up")} style={{ width: "90%", alignSelf: "center", backgroundColor:"#fff", marginTop: 20, padding: 15,borderRadius: 15 }}>
             <Text style={{textAlign:"center", fontWeight:"bold"}}>Sign up with email</Text>
           </Pressable>
         </View>
